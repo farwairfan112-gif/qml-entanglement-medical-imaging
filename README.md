@@ -2,7 +2,8 @@
 
 Code and result tables for the paper *"Does entanglement help angle-encoded variational quantum classifiers on
 medical images? A controlled study of accuracy, site shift, calibrated uncertainty and noise"* by Farwa Irfan and
-Muhammad Saad Randhawa (FAST-NUCES Islamabad), submitted to *Quantum Machine Intelligence*.
+Muhammad Saad Randhawa (FAST-NUCES Islamabad). The manuscript is in preparation;
+this README will be updated with the reference once it is published.
 
 Thirteen public medical imaging datasets are encoded once by a frozen DINOv2-B backbone, projected to eight angles on
 training rows only, and classified by 8-qubit circuits with and without CNOT gates, with fixed or trainable input
@@ -62,4 +63,4 @@ installs `medmnist`.
 
 ## Licence and citation
 
-MIT (see `LICENSE`). If you use this code, please cite the paper.
+MIT (see `LICENSE`). If you use this code before the paper is published, please cite this repository.
