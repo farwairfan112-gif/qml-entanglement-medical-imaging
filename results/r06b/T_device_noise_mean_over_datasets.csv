@@ -1,0 +1,13 @@
+head,depth,setting,auc,agree_with_exact,mean_abs_prob_diff,two_qubit_gates
+Q-ent-TS,2,device_kingston,0.8641,0.9418,0.0236,61.0
+Q-ent-TS,2,exact,0.869,1.0,0.0,61.0
+Q-ent-TS,2,shots_4096,0.8664,0.9615,0.0155,61.0
+Q-ent-TS,8,device_kingston,0.8543,0.8863,0.0671,253.0
+Q-ent-TS,8,exact,0.8595,1.0,0.0,253.0
+Q-ent-TS,8,shots_4096,0.8578,0.9686,0.0128,253.0
+Q-noent-TS,2,device_kingston,0.8507,0.9572,0.0258,0.0
+Q-noent-TS,2,exact,0.8563,1.0,0.0,0.0
+Q-noent-TS,2,shots_4096,0.8554,0.9894,0.0033,0.0
+Q-noent-TS,8,device_kingston,0.8506,0.9539,0.0267,0.0
+Q-noent-TS,8,exact,0.8567,1.0,0.0,0.0
+Q-noent-TS,8,shots_4096,0.8564,0.9939,0.0031,0.0

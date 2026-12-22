@@ -1,0 +1,21 @@
+comparison,folds,mean_diff,min_diff,max_diff,first_better_on,wilcoxon_p,holm_p,metric,layers
+Q-ent-TS − Q-noent-TS,13,0.0012,-0.0402,0.0396,7,0.946044921875,1.0,|coverage − 0.90| (positive = first closer),2
+C-mlp − Q-ent-TS,13,-0.0039,-0.0513,0.0462,5,0.497314453125,1.0,|coverage − 0.90| (positive = first closer),2
+C-mlp − Q-noent-TS,13,-0.0027,-0.0268,0.0285,5,0.305419921875,1.0,|coverage − 0.90| (positive = first closer),2
+Q-ent-TS − Q-ent,13,0.001,-0.2146,0.0825,9,0.243896484375,1.0,|coverage − 0.90| (positive = first closer),2
+Q-noent-TS − Q-noent,13,0.0055,-0.0322,0.0495,9,0.339599609375,1.0,|coverage − 0.90| (positive = first closer),2
+Q-ent-TS − Q-noent-TS,13,0.0018,-0.0192,0.025,6,0.7353515625,1.0,held-out ECE (positive = first lower),2
+C-mlp − Q-ent-TS,13,-0.0029,-0.0289,0.0239,5,0.454833984375,1.0,held-out ECE (positive = first lower),2
+C-mlp − Q-noent-TS,13,-0.0011,-0.048,0.049,6,0.83935546875,1.0,held-out ECE (positive = first lower),2
+Q-ent-TS − Q-ent,13,0.0102,-0.2392,0.1577,10,0.127197265625,0.5087890625,held-out ECE (positive = first lower),2
+Q-noent-TS − Q-noent,13,0.0079,-0.0042,0.0263,9,0.057373046875,0.286865234375,held-out ECE (positive = first lower),2
+Q-ent-TS − Q-noent-TS,13,0.0033,-0.008,0.0206,8,0.2734375,0.546875,|coverage − 0.90| (positive = first closer),8
+C-mlp − Q-ent-TS,13,-0.0055,-0.0216,0.0224,3,0.057373046875,0.2294921875,|coverage − 0.90| (positive = first closer),8
+C-mlp − Q-noent-TS,13,-0.0023,-0.0296,0.0202,4,0.375732421875,0.546875,|coverage − 0.90| (positive = first closer),8
+Q-ent-TS − Q-ent,13,0.0135,-0.0091,0.0504,10,0.03271484375,0.16357421875,|coverage − 0.90| (positive = first closer),8
+Q-noent-TS − Q-noent,13,0.0071,-0.0201,0.0455,11,0.057373046875,0.2294921875,|coverage − 0.90| (positive = first closer),8
+Q-ent-TS − Q-noent-TS,13,0.006,-0.0339,0.0372,9,0.339599609375,0.67919921875,held-out ECE (positive = first lower),8
+C-mlp − Q-ent-TS,13,-0.007,-0.0274,0.012,4,0.0478515625,0.2392578125,held-out ECE (positive = first lower),8
+C-mlp − Q-noent-TS,13,-0.001,-0.0476,0.0395,8,0.786865234375,0.786865234375,held-out ECE (positive = first lower),8
+Q-ent-TS − Q-ent,13,0.0144,-0.0082,0.0744,9,0.09423828125,0.376953125,held-out ECE (positive = first lower),8
+Q-noent-TS − Q-noent,13,0.007,-0.0115,0.0297,7,0.167724609375,0.503173828125,held-out ECE (positive = first lower),8

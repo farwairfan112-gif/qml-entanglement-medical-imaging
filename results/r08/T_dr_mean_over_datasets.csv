@@ -1,0 +1,17 @@
+,mean_test_auc
+"Q-dr [64 in, 2L]",0.8094
+"Q-dr-noent [64 in, 2L]",0.8951
+"C-mlp-64 [64 in, 2L]",0.8916
+"Q-dr [64 in, 8L]",0.848
+"Q-dr-noent [64 in, 8L]",0.8969
+"C-mlp-64 [64 in, 8L]",0.9051
+C-lin-64 [64 in],0.9114
+C-big-64 [64 in],0.9193
+"Q-ent [8 in, 2L]",0.6842
+"Q-noent [8 in, 2L]",0.834
+"Q-ent [8 in, 8L]",0.8309
+"Q-noent [8 in, 8L]",0.8347
+"C-mlp [8 in, 8L]",0.8652
+C-big [8 in],0.8692
+C-big [768 in],0.9289
+C-lin [768 in],0.9273

@@ -1,0 +1,6 @@
+head,test_ood_auc,drop,folds
+Q-ent,0.7582,0.0404,13
+Q-noent,0.7626,0.0272,13
+C-mlp,0.7969,0.0203,13
+Q-ent-TS,0.7984,0.0253,13
+Q-noent-TS,0.7872,0.0217,13

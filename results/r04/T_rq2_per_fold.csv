@@ -1,0 +1,235 @@
+depth,dataset,held_out,head,id_auc,ood_auc,ood_sd,drop
+2,camelyon17,h0,C-big,0.91,0.96,0.0016,-0.05
+2,camelyon17,h0,C-lin,0.8835,0.9588,0.0011,-0.0753
+2,camelyon17,h0,C-mlp,0.9141,0.9585,0.0019,-0.0444
+2,camelyon17,h0,C-surr,0.6331,0.5984,0.0555,0.0347
+2,camelyon17,h0,C-surr-big,0.8428,0.8375,0.033,0.0054
+2,camelyon17,h0,C-surr-low,0.8991,0.9453,0.0042,-0.0462
+2,camelyon17,h0,Q-ent,0.7605,0.7835,0.041,-0.023
+2,camelyon17,h0,Q-noent,0.8909,0.9427,0.0027,-0.0517
+2,camelyon17,h0,full C-big,0.914,0.9802,0.0018,-0.0662
+2,camelyon17,h0,full C-lin,0.9358,0.9756,0.0005,-0.0399
+2,camelyon17,h1,C-big,0.9234,0.9131,0.0089,0.0102
+2,camelyon17,h1,C-lin,0.8697,0.8882,0.01,-0.0185
+2,camelyon17,h1,C-mlp,0.925,0.9062,0.0036,0.0188
+2,camelyon17,h1,C-surr,0.6332,0.6153,0.0758,0.0179
+2,camelyon17,h1,C-surr-big,0.8366,0.8355,0.0238,0.0011
+2,camelyon17,h1,C-surr-low,0.9146,0.8952,0.0061,0.0194
+2,camelyon17,h1,Q-ent,0.6956,0.7914,0.0076,-0.0958
+2,camelyon17,h1,Q-noent,0.9057,0.8831,0.0054,0.0226
+2,camelyon17,h1,full C-big,0.9521,0.9598,0.0044,-0.0077
+2,camelyon17,h1,full C-lin,0.9527,0.9633,0.0025,-0.0107
+2,camelyon17,h2,C-big,0.8239,0.9411,0.0058,-0.1171
+2,camelyon17,h2,C-lin,0.813,0.9337,0.0088,-0.1207
+2,camelyon17,h2,C-mlp,0.8279,0.9411,0.0082,-0.1133
+2,camelyon17,h2,C-surr,0.5304,0.5535,0.0562,-0.0232
+2,camelyon17,h2,C-surr-big,0.7846,0.803,0.0494,-0.0183
+2,camelyon17,h2,C-surr-low,0.8534,0.9067,0.0211,-0.0533
+2,camelyon17,h2,Q-ent,0.6562,0.6858,0.0281,-0.0296
+2,camelyon17,h2,Q-noent,0.8317,0.8981,0.0119,-0.0664
+2,camelyon17,h2,full C-big,0.8938,0.9624,0.0063,-0.0686
+2,camelyon17,h2,full C-lin,0.8897,0.954,0.0058,-0.0643
+2,camelyon17,h3,C-big,0.8975,0.9429,0.0007,-0.0454
+2,camelyon17,h3,C-lin,0.8762,0.9269,0.0053,-0.0508
+2,camelyon17,h3,C-mlp,0.8838,0.9327,0.0086,-0.0489
+2,camelyon17,h3,C-surr,0.6279,0.6412,0.0419,-0.0133
+2,camelyon17,h3,C-surr-big,0.8269,0.8573,0.0273,-0.0304
+2,camelyon17,h3,C-surr-low,0.8988,0.9228,0.0086,-0.024
+2,camelyon17,h3,Q-ent,0.7223,0.829,0.0108,-0.1066
+2,camelyon17,h3,Q-noent,0.8935,0.9208,0.007,-0.0273
+2,camelyon17,h3,full C-big,0.9293,0.9732,0.0011,-0.0439
+2,camelyon17,h3,full C-lin,0.937,0.9713,0.0023,-0.0343
+2,camelyon17,h4,C-big,0.9538,0.9559,0.0063,-0.0021
+2,camelyon17,h4,C-lin,0.9302,0.9078,0.0169,0.0224
+2,camelyon17,h4,C-mlp,0.94,0.9275,0.0128,0.0125
+2,camelyon17,h4,C-surr,0.6524,0.628,0.0209,0.0244
+2,camelyon17,h4,C-surr-big,0.8736,0.8447,0.0456,0.029
+2,camelyon17,h4,C-surr-low,0.9268,0.9258,0.0155,0.001
+2,camelyon17,h4,Q-ent,0.8408,0.6576,0.0167,0.1832
+2,camelyon17,h4,Q-noent,0.9193,0.9034,0.0154,0.0159
+2,camelyon17,h4,full C-big,0.9766,0.9705,0.0122,0.0061
+2,camelyon17,h4,full C-lin,0.9774,0.9623,0.0011,0.0151
+2,cxr,chexpert,C-big,0.677,0.6113,0.0024,0.0657
+2,cxr,chexpert,C-lin,0.663,0.6218,0.0026,0.0412
+2,cxr,chexpert,C-mlp,0.672,0.6146,0.0044,0.0574
+2,cxr,chexpert,C-surr,0.5303,0.5141,0.0062,0.0162
+2,cxr,chexpert,C-surr-big,0.5974,0.5471,0.0098,0.0503
+2,cxr,chexpert,C-surr-low,0.664,0.6025,0.0029,0.0615
+2,cxr,chexpert,Q-ent,0.5817,0.5418,0.006,0.0399
+2,cxr,chexpert,Q-noent,0.6657,0.6024,0.0018,0.0633
+2,cxr,chexpert,full C-big,0.8227,0.7563,0.0061,0.0663
+2,cxr,chexpert,full C-lin,0.8164,0.7522,0.0026,0.0642
+2,cxr,nih,C-big,0.684,0.6485,0.003,0.0355
+2,cxr,nih,C-lin,0.6735,0.6496,0.0055,0.024
+2,cxr,nih,C-mlp,0.6799,0.6492,0.0041,0.0308
+2,cxr,nih,C-surr,0.5348,0.5186,0.0142,0.0163
+2,cxr,nih,C-surr-big,0.613,0.5433,0.0089,0.0697
+2,cxr,nih,C-surr-low,0.6683,0.6249,0.0022,0.0434
+2,cxr,nih,Q-ent,0.5548,0.5391,0.0128,0.0156
+2,cxr,nih,Q-noent,0.6642,0.6294,0.0017,0.0348
+2,cxr,nih,full C-big,0.8135,0.8031,0.0048,0.0104
+2,cxr,nih,full C-lin,0.8164,0.7996,0.0013,0.0168
+2,fitzpatrick17k,fst12,C-big,0.7365,0.7221,0.0042,0.0145
+2,fitzpatrick17k,fst12,C-lin,0.698,0.6915,0.0019,0.0065
+2,fitzpatrick17k,fst12,C-mlp,0.7115,0.7017,0.0023,0.0098
+2,fitzpatrick17k,fst12,C-surr,0.5891,0.575,0.0178,0.0141
+2,fitzpatrick17k,fst12,C-surr-big,0.6991,0.6819,0.0022,0.0172
+2,fitzpatrick17k,fst12,C-surr-low,0.706,0.6957,0.002,0.0103
+2,fitzpatrick17k,fst12,Q-ent,0.6362,0.635,0.006,0.0011
+2,fitzpatrick17k,fst12,Q-noent,0.6981,0.6853,0.0046,0.0127
+2,fitzpatrick17k,fst12,full C-big,0.8882,0.8256,0.0027,0.0626
+2,fitzpatrick17k,fst12,full C-lin,0.8693,0.7938,0.0028,0.0755
+2,fitzpatrick17k,fst34,C-big,0.7507,0.7216,0.0049,0.0291
+2,fitzpatrick17k,fst34,C-lin,0.7062,0.6832,0.0007,0.023
+2,fitzpatrick17k,fst34,C-mlp,0.7207,0.6858,0.0116,0.035
+2,fitzpatrick17k,fst34,C-surr,0.5731,0.5716,0.0135,0.0016
+2,fitzpatrick17k,fst34,C-surr-big,0.7044,0.6925,0.0055,0.0119
+2,fitzpatrick17k,fst34,C-surr-low,0.7028,0.6893,0.0046,0.0135
+2,fitzpatrick17k,fst34,Q-ent,0.6461,0.6435,0.0027,0.0026
+2,fitzpatrick17k,fst34,Q-noent,0.6956,0.6762,0.0038,0.0193
+2,fitzpatrick17k,fst34,full C-big,0.8404,0.8414,0.0051,-0.0011
+2,fitzpatrick17k,fst34,full C-lin,0.8348,0.8282,0.001,0.0066
+2,fitzpatrick17k,fst56,C-big,0.7688,0.6921,0.0069,0.0767
+2,fitzpatrick17k,fst56,C-lin,0.7124,0.6771,0.0021,0.0353
+2,fitzpatrick17k,fst56,C-mlp,0.7257,0.6806,0.0041,0.0451
+2,fitzpatrick17k,fst56,C-surr,0.563,0.5411,0.0244,0.0219
+2,fitzpatrick17k,fst56,C-surr-big,0.7313,0.6671,0.0089,0.0643
+2,fitzpatrick17k,fst56,C-surr-low,0.7201,0.6603,0.0031,0.0598
+2,fitzpatrick17k,fst56,Q-ent,0.6643,0.591,0.0064,0.0733
+2,fitzpatrick17k,fst56,Q-noent,0.7091,0.6501,0.004,0.0589
+2,fitzpatrick17k,fst56,full C-big,0.8679,0.8179,0.0081,0.05
+2,fitzpatrick17k,fst56,full C-lin,0.8584,0.7821,0.0014,0.0763
+2,retina,aptos,C-big,0.8449,0.8162,0.0032,0.0287
+2,retina,aptos,C-lin,0.8244,0.7585,0.0064,0.0659
+2,retina,aptos,C-mlp,0.8295,0.7865,0.0182,0.0429
+2,retina,aptos,C-surr,0.5447,0.5289,0.0306,0.0159
+2,retina,aptos,C-surr-big,0.7143,0.6254,0.0061,0.0888
+2,retina,aptos,C-surr-low,0.8078,0.6258,0.0291,0.1819
+2,retina,aptos,Q-ent,0.6098,0.578,0.0185,0.0318
+2,retina,aptos,Q-noent,0.7971,0.6702,0.0167,0.127
+2,retina,aptos,full C-big,0.9131,0.824,0.0066,0.0891
+2,retina,aptos,full C-lin,0.9073,0.8015,0.0013,0.1059
+2,retina,ddr,C-big,0.8969,0.7373,0.0078,0.1597
+2,retina,ddr,C-lin,0.8973,0.7471,0.003,0.1502
+2,retina,ddr,C-mlp,0.8974,0.7152,0.0203,0.1822
+2,retina,ddr,C-surr,0.5708,0.5098,0.0292,0.0611
+2,retina,ddr,C-surr-big,0.7788,0.5247,0.0141,0.2541
+2,retina,ddr,C-surr-low,0.8841,0.7118,0.0032,0.1723
+2,retina,ddr,Q-ent,0.7186,0.5095,0.0174,0.2091
+2,retina,ddr,Q-noent,0.8746,0.7103,0.0066,0.1644
+2,retina,ddr,full C-big,0.9348,0.7816,0.0126,0.1532
+2,retina,ddr,full C-lin,0.9351,0.8034,0.002,0.1317
+2,retina,idrid,C-big,0.8501,0.7844,0.0014,0.0657
+2,retina,idrid,C-lin,0.8186,0.7841,0.0046,0.0345
+2,retina,idrid,C-mlp,0.8313,0.7784,0.0069,0.0529
+2,retina,idrid,C-surr,0.544,0.4968,0.0107,0.0472
+2,retina,idrid,C-surr-big,0.7318,0.5484,0.0665,0.1835
+2,retina,idrid,C-surr-low,0.8012,0.7605,0.0055,0.0407
+2,retina,idrid,Q-ent,0.6418,0.5719,0.0177,0.0699
+2,retina,idrid,Q-noent,0.797,0.7622,0.0024,0.0348
+2,retina,idrid,full C-big,0.9244,0.8641,0.0053,0.0603
+2,retina,idrid,full C-lin,0.915,0.8483,0.0008,0.0667
+8,camelyon17,h0,C-big,0.91,0.96,0.0016,-0.05
+8,camelyon17,h0,C-lin,0.8835,0.9588,0.0011,-0.0753
+8,camelyon17,h0,C-mlp,0.9126,0.9552,0.0025,-0.0426
+8,camelyon17,h0,C-surr,0.7222,0.785,0.0598,-0.0628
+8,camelyon17,h0,C-surr-big,0.8428,0.8375,0.033,0.0054
+8,camelyon17,h0,C-surr-low,0.9158,0.9468,0.0013,-0.031
+8,camelyon17,h0,Q-ent,0.9055,0.935,0.0042,-0.0295
+8,camelyon17,h0,Q-noent,0.8902,0.9446,0.0022,-0.0543
+8,camelyon17,h1,C-big,0.9234,0.9131,0.0089,0.0102
+8,camelyon17,h1,C-lin,0.8697,0.8882,0.01,-0.0185
+8,camelyon17,h1,C-mlp,0.9032,0.9204,0.0015,-0.0172
+8,camelyon17,h1,C-surr,0.7386,0.757,0.0452,-0.0185
+8,camelyon17,h1,C-surr-big,0.8366,0.8355,0.0238,0.0011
+8,camelyon17,h1,C-surr-low,0.9238,0.9121,0.0012,0.0117
+8,camelyon17,h1,Q-ent,0.9191,0.895,0.0058,0.0241
+8,camelyon17,h1,Q-noent,0.863,0.8603,0.013,0.0027
+8,camelyon17,h2,C-big,0.8239,0.9411,0.0058,-0.1171
+8,camelyon17,h2,C-lin,0.813,0.9337,0.0088,-0.1207
+8,camelyon17,h2,C-mlp,0.8262,0.9347,0.0159,-0.1085
+8,camelyon17,h2,C-surr,0.678,0.6619,0.0748,0.0161
+8,camelyon17,h2,C-surr-big,0.7846,0.803,0.0494,-0.0183
+8,camelyon17,h2,C-surr-low,0.871,0.9251,0.0111,-0.0541
+8,camelyon17,h2,Q-ent,0.8539,0.912,0.0101,-0.0581
+8,camelyon17,h2,Q-noent,0.8038,0.8957,0.0168,-0.0918
+8,camelyon17,h3,C-big,0.8975,0.9429,0.0007,-0.0454
+8,camelyon17,h3,C-lin,0.8762,0.9269,0.0053,-0.0508
+8,camelyon17,h3,C-mlp,0.9213,0.9416,0.0007,-0.0202
+8,camelyon17,h3,C-surr,0.7409,0.7679,0.0782,-0.027
+8,camelyon17,h3,C-surr-big,0.8269,0.8573,0.0273,-0.0304
+8,camelyon17,h3,C-surr-low,0.9084,0.9306,0.0038,-0.0222
+8,camelyon17,h3,Q-ent,0.9068,0.9223,0.0089,-0.0155
+8,camelyon17,h3,Q-noent,0.8802,0.9214,0.0023,-0.0412
+8,camelyon17,h4,C-big,0.9538,0.9559,0.0063,-0.0021
+8,camelyon17,h4,C-lin,0.9302,0.9078,0.0169,0.0224
+8,camelyon17,h4,C-mlp,0.9456,0.9401,0.0097,0.0055
+8,camelyon17,h4,C-surr,0.8005,0.7687,0.1164,0.0319
+8,camelyon17,h4,C-surr-big,0.8736,0.8447,0.0456,0.029
+8,camelyon17,h4,C-surr-low,0.9444,0.9543,0.0012,-0.0099
+8,camelyon17,h4,Q-ent,0.9309,0.9231,0.019,0.0078
+8,camelyon17,h4,Q-noent,0.9135,0.9002,0.0139,0.0133
+8,cxr,chexpert,C-big,0.677,0.6113,0.0024,0.0657
+8,cxr,chexpert,C-lin,0.663,0.6218,0.0026,0.0412
+8,cxr,chexpert,C-mlp,0.6702,0.6104,0.0052,0.0597
+8,cxr,chexpert,C-surr,0.5705,0.5387,0.0233,0.0319
+8,cxr,chexpert,C-surr-big,0.5974,0.5471,0.0098,0.0503
+8,cxr,chexpert,C-surr-low,0.6599,0.5985,0.0041,0.0614
+8,cxr,chexpert,Q-ent,0.6606,0.6005,0.0031,0.0601
+8,cxr,chexpert,Q-noent,0.6622,0.6044,0.002,0.0577
+8,cxr,nih,C-big,0.684,0.6485,0.003,0.0355
+8,cxr,nih,C-lin,0.6735,0.6496,0.0055,0.024
+8,cxr,nih,C-mlp,0.6827,0.6457,0.0037,0.037
+8,cxr,nih,C-surr,0.5683,0.5371,0.0471,0.0312
+8,cxr,nih,C-surr-big,0.613,0.5433,0.0089,0.0697
+8,cxr,nih,C-surr-low,0.6666,0.6105,0.0027,0.0562
+8,cxr,nih,Q-ent,0.6422,0.5914,0.0096,0.0508
+8,cxr,nih,Q-noent,0.6633,0.621,0.005,0.0423
+8,fitzpatrick17k,fst12,C-big,0.7365,0.7221,0.0042,0.0145
+8,fitzpatrick17k,fst12,C-lin,0.698,0.6915,0.0019,0.0065
+8,fitzpatrick17k,fst12,C-mlp,0.7195,0.7072,0.0049,0.0123
+8,fitzpatrick17k,fst12,C-surr,0.6246,0.6158,0.0081,0.0088
+8,fitzpatrick17k,fst12,C-surr-big,0.6991,0.6819,0.0022,0.0172
+8,fitzpatrick17k,fst12,C-surr-low,0.7199,0.7026,0.0012,0.0173
+8,fitzpatrick17k,fst12,Q-ent,0.6791,0.683,0.0069,-0.0039
+8,fitzpatrick17k,fst12,Q-noent,0.7019,0.6926,0.0007,0.0094
+8,fitzpatrick17k,fst34,C-big,0.7507,0.7216,0.0049,0.0291
+8,fitzpatrick17k,fst34,C-lin,0.7062,0.6832,0.0007,0.023
+8,fitzpatrick17k,fst34,C-mlp,0.7369,0.7092,0.004,0.0277
+8,fitzpatrick17k,fst34,C-surr,0.646,0.6258,0.0109,0.0202
+8,fitzpatrick17k,fst34,C-surr-big,0.7044,0.6925,0.0055,0.0119
+8,fitzpatrick17k,fst34,C-surr-low,0.7206,0.7028,0.0035,0.0178
+8,fitzpatrick17k,fst34,Q-ent,0.7106,0.694,0.009,0.0166
+8,fitzpatrick17k,fst34,Q-noent,0.7034,0.6827,0.0012,0.0207
+8,fitzpatrick17k,fst56,C-big,0.7688,0.6921,0.0069,0.0767
+8,fitzpatrick17k,fst56,C-lin,0.7124,0.6771,0.0021,0.0353
+8,fitzpatrick17k,fst56,C-mlp,0.734,0.6848,0.014,0.0492
+8,fitzpatrick17k,fst56,C-surr,0.6493,0.6093,0.0276,0.04
+8,fitzpatrick17k,fst56,C-surr-big,0.7313,0.6671,0.0089,0.0643
+8,fitzpatrick17k,fst56,C-surr-low,0.7329,0.6734,0.0081,0.0595
+8,fitzpatrick17k,fst56,Q-ent,0.7254,0.6653,0.0172,0.0601
+8,fitzpatrick17k,fst56,Q-noent,0.7147,0.647,0.005,0.0677
+8,retina,aptos,C-big,0.8449,0.8162,0.0032,0.0287
+8,retina,aptos,C-lin,0.8244,0.7585,0.0064,0.0659
+8,retina,aptos,C-mlp,0.835,0.7977,0.0082,0.0373
+8,retina,aptos,C-surr,0.5633,0.5002,0.0216,0.0631
+8,retina,aptos,C-surr-big,0.7143,0.6254,0.0061,0.0888
+8,retina,aptos,C-surr-low,0.8121,0.6589,0.0148,0.1532
+8,retina,aptos,Q-ent,0.7812,0.6402,0.0098,0.1409
+8,retina,aptos,Q-noent,0.7975,0.6753,0.0076,0.1222
+8,retina,ddr,C-big,0.8969,0.7373,0.0078,0.1597
+8,retina,ddr,C-lin,0.8973,0.7471,0.003,0.1502
+8,retina,ddr,C-mlp,0.8955,0.722,0.0095,0.1735
+8,retina,ddr,C-surr,0.6229,0.5123,0.0373,0.1107
+8,retina,ddr,C-surr-big,0.7788,0.5247,0.0141,0.2541
+8,retina,ddr,C-surr-low,0.8842,0.7096,0.0166,0.1746
+8,retina,ddr,Q-ent,0.8708,0.6635,0.0104,0.2073
+8,retina,ddr,Q-noent,0.8764,0.7087,0.0055,0.1676
+8,retina,idrid,C-big,0.8501,0.7844,0.0014,0.0657
+8,retina,idrid,C-lin,0.8186,0.7841,0.0046,0.0345
+8,retina,idrid,C-mlp,0.8416,0.7909,0.0077,0.0507
+8,retina,idrid,C-surr,0.5808,0.5062,0.0416,0.0746
+8,retina,idrid,C-surr-big,0.7318,0.5484,0.0665,0.1835
+8,retina,idrid,C-surr-low,0.8098,0.7596,0.0109,0.0502
+8,retina,idrid,Q-ent,0.7958,0.731,0.0232,0.0648
+8,retina,idrid,Q-noent,0.7978,0.7603,0.0025,0.0375

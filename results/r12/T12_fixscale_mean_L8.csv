@@ -1,0 +1,10 @@
+head,mean_test_auc
+Q-ent,0.8274
+Q-ent-x05,0.8656
+Q-ent-x025,0.8682
+Q-ent-TS,0.8645
+Q-noent,0.8376
+Q-noent-x05,0.8586
+Q-noent-x025,0.8601
+Q-noent-TS,0.8567
+C-mlp,0.8677

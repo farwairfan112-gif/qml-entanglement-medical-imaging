@@ -1,0 +1,11 @@
+head,test_ood_auc,drop
+Q-ent,0.6429,0.0286
+Q-noent,0.7642,0.0314
+C-surr,0.5609,0.018
+C-mlp,0.7906,0.0216
+C-lin,0.7868,0.0106
+C-big,0.8036,0.0209
+C-surr-low,0.7667,0.037
+C-surr-big,0.6929,0.0559
+full C-lin,0.8643,0.0315
+full C-big,0.8739,0.0239
