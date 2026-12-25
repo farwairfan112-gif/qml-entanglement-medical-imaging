@@ -1,9 +1,8 @@
 # Does entanglement help angle-encoded variational quantum classifiers on medical images?
 
 Code and result tables for the paper *"Does entanglement help angle-encoded variational quantum classifiers on
-medical images? A controlled study of accuracy, site shift, calibrated uncertainty and noise"* by Farwa Irfan and
-Muhammad Saad Randhawa (FAST-NUCES Islamabad). The manuscript is in preparation;
-this README will be updated with the reference once it is published.
+medical images? A controlled study of accuracy, site shift, calibrated uncertainty and noise"*. The manuscript is in
+preparation; this README will be updated with the reference once it is published.
 
 Thirteen public medical imaging datasets are encoded once by a frozen DINOv2-B backbone, projected to eight angles on
 training rows only, and classified by 8-qubit circuits with and without CNOT gates, with fixed or trainable input
@@ -37,7 +36,7 @@ Run in this order. Each notebook reads the output folder of the ones before it; 
 | `14_small_scales_linearity.ipynb` | Fixed input scales c = 0.125 and 0.0625; linearity of each trained circuit in its inputs; all equivalence tests from unrounded values at margins of 0.005, 0.01 and 0.02 |
 | `15_raw_pixel_headroom.ipynb` | Raw 28-pixel inputs for the eight MedMNIST datasets (same rows and splits): does the entanglement gap grow when the inputs leave more room for a nonlinear model? |
 
-`notebooks/versions/` holds earlier versions kept for the record (single-GPU notebook 04, notebook 05 v1/v2,
+`notebooks/versions/` holds earlier versions kept for the record (notebook 01 v4 with hash-based duplicate detection, replaced by the thumbnail-correlation version used for the paper; single-GPU notebook 04, notebook 05 v1/v2,
 notebook 10 v1, notebook 13 v1, whose tables cell missed runs reused from earlier notebooks; v2 fixes that).
 
 Every notebook runs self-tests (simulator against PennyLane, leakage checks, parameter counts) before its long runs
