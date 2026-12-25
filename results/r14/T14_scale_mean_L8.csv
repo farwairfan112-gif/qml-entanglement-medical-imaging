@@ -1,0 +1,16 @@
+head,mean_test_auc,n_datasets
+Q-ent,0.8274,13
+Q-ent-x05,0.8656,13
+Q-ent-x025,0.8682,13
+Q-ent-x0125,0.8631,13
+Q-ent-x00625,0.8593,13
+Q-ent-TS,0.8645,13
+Q-noent,0.8376,13
+Q-noent-x05,0.8586,13
+Q-noent-x025,0.8601,13
+Q-noent-x0125,0.8598,13
+Q-noent-x00625,0.858,13
+Q-noent-TS,0.8567,13
+C-mlp,0.8677,13
+C-lin,0.8579,13
+C-big,0.8709,13
