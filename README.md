@@ -34,6 +34,8 @@ Run in this order. Each notebook reads the output folder of the ones before it; 
 | `11_fixed_scale_and_patience.ipynb` | Fixed input scales c = 0.5 and 0.25; re-uploading with patience 100 |
 | `12_scale_and_parity.ipynb` | Scale comparison on all 13 datasets at 2 and 8 layers; parity positive control |
 | `13_controls_all_heads_v2.ipynb` | Graded linear-plus-parity control; shuffled labels for all 12 heads; backbone ablation with the six-value grid |
+| `14_small_scales_linearity.ipynb` | Fixed input scales c = 0.125 and 0.0625; linearity of each trained circuit in its inputs; all equivalence tests from unrounded values at margins of 0.005, 0.01 and 0.02 |
+| `15_raw_pixel_headroom.ipynb` | Raw 28-pixel inputs for the eight MedMNIST datasets (same rows and splits): does the entanglement gap grow when the inputs leave more room for a nonlinear model? |
 
 `notebooks/versions/` holds earlier versions kept for the record (single-GPU notebook 04, notebook 05 v1/v2,
 notebook 10 v1, notebook 13 v1, whose tables cell missed runs reused from earlier notebooks; v2 fixes that).
